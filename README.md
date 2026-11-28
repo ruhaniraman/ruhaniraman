@@ -2,7 +2,7 @@
 <!-- Put this file and the assets/ folder in a repo named exactly: ruhaniraman -->
 
 <p align="center">
-  <img src="assets/banner.png" alt="Pixel-art cat astronaut floating in space" width="100%"/>
+  <img src="banner.png" alt="Pixel-art cat astronaut floating in space" width="100%"/>
 </p>
 
 <p align="center">
@@ -26,13 +26,13 @@
       Saturn is my favourite planet.
     </td>
     <td width="38%" align="center" valign="middle">
-      <img src="assets/saturn.svg" alt="Saturn with glowing rings" width="240"/>
+      <img src="saturn.svg" alt="Saturn with glowing rings" width="240"/>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="assets/divider.svg" alt="" width="100%"/>
+  <img src="divider.svg" alt="" width="100%"/>
 </p>
 
 ### 🧠 What I work on
@@ -103,7 +103,7 @@
 </table>
 
 <p align="center">
-  <img src="assets/divider.svg" alt="" width="100%"/>
+  <img src="divider.svg" alt="" width="100%"/>
 </p>
 
 ### 🛠️ Toolkit
@@ -122,7 +122,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/divider.svg" alt="" width="100%"/>
+  <img src="divider.svg" alt="" width="100%"/>
 </p>
 
 <p align="center"><i>Ad astra, one model at a time ✨</i></p>
